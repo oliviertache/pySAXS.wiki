@@ -1,4 +1,5 @@
 ### What is pySAXS ###
+[SeeExamples]
 We develop a series of modules entirely written in Python language grouped under the name pySAXS (Python for SAXS), allowing to process the different operations for the SAXS data treatment. pySAXS is open source and based on Numpy and SciPy libraries.
 
 Initially designed for the three homemade LIONS SAXS experiments (USAXS[1], SAXS[2], WAXS), the package is completely independent from experimental details. 
