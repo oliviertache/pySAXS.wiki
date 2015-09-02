@@ -18,6 +18,6 @@ References:
 [4] Kieffer, J.; Wright, J. P. Powder Diffraction 2013, 28, S339–S350.
 
 ### How to install ? ###
-You can download the source code on github, or simply tape :+1: 
+You can download the source code on github, or simply tape :
 
 pip install pySAXS
